@@ -4,10 +4,10 @@
 
 [简体中文](README.md) | English
 
-[![Website](https://img.shields.io/badge/Website-dtsola.com-blue?logo=googlechrome)](https://www.dtsola.com/)
-[![XiaoyaoAI Community](https://img.shields.io/badge/XiaoyaoAI_Community-Join_us-purple?logo=wechat)](https://www.xiaoyaosai.com/community/)
-[![Bilibili](https://img.shields.io/badge/Bilibili-736015-pink?logo=bilibili)](https://space.bilibili.com/736015)
-[![Xiaohongshu](https://img.shields.io/badge/Xiaohongshu-Profile-red?logo=xiaohongshu)](https://www.xiaohongshu.com/user/profile/5b4c0597e8ac2b06aa13346d)
+[![Website](images/badge-website-en.svg)](https://www.dtsola.com/)
+[![XiaoyaoAI Community](images/badge-community-en.svg)](https://www.xiaoyaosai.com/community/)
+[![Bilibili](images/badge-bilibili-en.svg)](https://space.bilibili.com/736015)
+[![Xiaohongshu](images/badge-xiaohongshu-en.svg)](https://www.xiaohongshu.com/user/profile/5b4c0597e8ac2b06aa13346d)
 
 **IT Solutions Architect | Solo Founder | 10+ Years in Software**
 
@@ -78,6 +78,8 @@ Together they form a complete loop around the XiaoyaoClaw agent workspace. All M
 
 </details>
 
+> 🧩 The capability models have **10,000+ downloads** on [ClawHub](https://clawhub.ai/dtsola).
+
 ---
 
 ## 🚀 Open Source
@@ -92,7 +94,7 @@ Together they form a complete loop around the XiaoyaoClaw agent workspace. All M
 
 <p align="center">
   <a href="https://github.com/dtsola/xiaoyaosearch">
-    <img src="https://img.shields.io/github/stars/dtsola/xiaoyaosearch?style=social" alt="GitHub Stars">
+    <img src="images/badge-stars.svg" alt="GitHub Stars">
   </a>
 </p>
 

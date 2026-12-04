@@ -8,10 +8,10 @@
 
 简体中文 | [English](README_EN.md)
 
-[![个人网站](https://img.shields.io/badge/网站-dtsola.com-blue?logo=googlechrome)](https://www.dtsola.com/)
-[![小遥AI社区](https://img.shields.io/badge/小遥AI社区-加入社区-purple?logo=wechat)](https://www.xiaoyaosai.com/community/)
-[![B站](https://img.shields.io/badge/B站-736015-pink?logo=bilibili)](https://space.bilibili.com/736015)
-[![小红书](https://img.shields.io/badge/小红书-个人主页-red?logo=xiaohongshu)](https://www.xiaohongshu.com/user/profile/5b4c0597e8ac2b06aa13346d)
+[![个人网站](images/badge-website.svg)](https://www.dtsola.com/)
+[![小遥AI社区](images/badge-community.svg)](https://www.xiaoyaosai.com/community/)
+[![B站](images/badge-bilibili.svg)](https://space.bilibili.com/736015)
+[![小红书](images/badge-xiaohongshu.svg)](https://www.xiaohongshu.com/user/profile/5b4c0597e8ac2b06aa13346d)
 
 **IT解决方案架构师 | 一人公司实践者 | 10+年开发经验**
 
@@ -84,6 +84,8 @@
 
 </details>
 
+> 🧩 能力模型已在 [ClawHub](https://clawhub.ai/dtsola) 累计获得 **10,000+ 次下载**。
+
 ---
 
 ## 🚀 开源项目
@@ -98,7 +100,7 @@
 
 <p align="center">
   <a href="https://github.com/dtsola/xiaoyaosearch">
-    <img src="https://img.shields.io/github/stars/dtsola/xiaoyaosearch?style=social" alt="GitHub Stars">
+    <img src="images/badge-stars.svg" alt="GitHub Stars">
   </a>
 </p>
 
