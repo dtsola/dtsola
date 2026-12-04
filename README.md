@@ -43,7 +43,7 @@
 
 <p align="center">
   <a href="https://www.xiaoyaosai.com/xiaoyaoclaw/">
-    <img src="images/xiaoyaoclaw-overview.webp" width="720" alt="小遥Claw 桌面控制台">
+    <img src="images/xiaoyaoclaw-poster.png" width="720" alt="小遥Claw 产品海报">
   </a>
 </p>
 

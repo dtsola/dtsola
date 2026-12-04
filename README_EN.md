@@ -37,7 +37,7 @@ I also work to connect **developers / users / founders** into a win-win AI ecosy
 
 <p align="center">
   <a href="https://www.xiaoyaosai.com/xiaoyaoclaw/">
-    <img src="images/xiaoyaoclaw-overview.webp" width="720" alt="XiaoyaoClaw desktop console">
+    <img src="images/xiaoyaoclaw-poster-en.png" width="720" alt="XiaoyaoClaw product poster">
   </a>
 </p>
 
